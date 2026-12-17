@@ -19,7 +19,7 @@ class Client
     private ?string $nom = null;
 
     #[ORM\Column(length: 130)]
-    private ?string $telepone = null;
+    private ?string $telephone = null;
 
     /**
      * @var Collection<int, Reservation>
@@ -49,14 +49,14 @@ class Client
         return $this;
     }
 
-    public function getTelepone(): ?string
+    public function getTelephone(): ?string
     {
-        return $this->telepone;
+        return $this->telephone;
     }
 
-    public function setTelepone(string $telepone): static
+    public function setTelephone(string $telephone): static
     {
-        $this->telepone = $telepone;
+        $this->telephone = $telephone;
 
         return $this;
     }
